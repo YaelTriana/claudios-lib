@@ -23,5 +23,5 @@ Proyecto de trabajo con historias y tickets. Stack: <stack>. Repo: `<ruta-repo>`
 - **Git estricto:** una rama por ticket, commits pequeños y descriptivos, todo entra por PR a `<rama-principal>` (nunca push directo), QA (probador → revisor → director) antes de cerrar.
 - **Push y PR:** <regla-push-libre>
 - Nunca `push --force` ni `reset --hard`.
-- **Ejecución: con subagentes.** Por cada tarea del plan, un subagente implementador y un subagente revisor (superpowers:subagent-driven-development). Tú coordinas y pasas los informes completos; un subagente no invoca a otro.
+- **Ejecución: con subagentes.** Por cada tarea del plan, un subagente implementador y un subagente revisor (superpowers:subagent-driven-development). Tú coordinas y pasas los informes completos; un subagente no invoca a otro. Fija el modelo al despacharlos (heredan el del padre): implementador y revisor con `model: sonnet`; tareas mecánicas o de solo lectura con `haiku`; `opus` solo si la tarea es de arquitectura, riesgosa o falló 2 veces. Los agents del paquete ya traen su `model:`.
 - Respuestas breves y precisas, en español.

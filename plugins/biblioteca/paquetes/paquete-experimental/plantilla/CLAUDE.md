@@ -15,5 +15,5 @@ Proyecto nuevo y propio. Stack: <stack>. Este modo no cambia: no apliques reglas
 - Lee `docs/estado.md` al iniciar la sesión y actualízalo al cambiar de fase o tomar una decisión.
 - No saltes fases sin que el usuario lo pida.
 - **Git:** nunca hagas commit ni push por tu cuenta. Solo cuando el usuario lo pida (los permisos te preguntarán igual).
-- **Ejecución:** directa. Implementa tú en la sesión (superpowers:executing-plans), sin subagentes por tarea; un revisor al final solo si el usuario lo pide.
+- **Ejecución:** directa. Implementa tú en la sesión (superpowers:executing-plans), sin subagentes por tarea; un revisor al final solo si el usuario lo pide (despáchalo con `model: sonnet`).
 - Respuestas breves y precisas, en español.
