@@ -1,0 +1,15 @@
+{
+  "name": "claudios-lib",
+  "owner": {
+    "name": "YaelTriana",
+    "url": "https://github.com/YaelTriana"
+  },
+  "description": "Biblioteca de skills de Claude en español, con paquetes por modo.",
+  "plugins": [
+    {
+      "name": "biblioteca",
+      "source": "./plugins/biblioteca",
+      "description": "Biblioteca de skills, agents, workflows y paquetes por modo (experimental, scrum, tutor) con un bibliotecario que recomienda qué usar."
+    }
+  ]
+}

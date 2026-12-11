@@ -1,0 +1,29 @@
+{
+  "name": "biblioteca",
+  "version": "0.1.0",
+  "description": "Biblioteca de skills, agents, workflows y paquetes por modo (experimental, scrum, tutor) con un bibliotecario que recomienda qué usar.",
+  "author": {
+    "name": "YaelTriana",
+    "url": "https://github.com/YaelTriana"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "workflows",
+    "scrum",
+    "tutor",
+    "biblioteca",
+    "español"
+  ],
+  "skills": [
+    "./skills/propia/"
+  ],
+  "agents": [
+    "./skills/propia/director-tecnico/director-tecnico.md",
+    "./skills/propia/explorador-cerebro/explorador-cerebro.md",
+    "./skills/propia/guardian-capas/guardian-capas.md",
+    "./skills/propia/probador-pruebas/probador-pruebas.md",
+    "./skills/propia/revisor-modulo/revisor-modulo.md"
+  ]
+}
